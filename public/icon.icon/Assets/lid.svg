@@ -1,0 +1,10 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="top" x1="368.8" y1="533.3" x2="654.2" y2="170.5" gradientUnits="userSpaceOnUse"><stop stop-color="#3badfd"/><stop offset="1" stop-color="#67c8fd"/></linearGradient><linearGradient id="lidL" x1="262.0" y1="565.2" x2="388.5" y2="446.9" gradientUnits="userSpaceOnUse"><stop stop-color="#0e6ae1"/><stop offset="1" stop-color="#1a79ee"/></linearGradient><linearGradient id="lidR" x1="768.4" y1="564.6" x2="625.9" y2="445.5" gradientUnits="userSpaceOnUse"><stop stop-color="#1a7de9"/><stop offset="1" stop-color="#1f86fb"/></linearGradient><clipPath id="cube"><path d="M519.5 138.1 L874.3 344.7 Q879.8 348.0 879.8 354.4 L879.8 427.6 Q879.8 431.2 876.7 433.1 L874.5 434.4 Q873.6 435.0 873.6 436.0 L873.6 696.5 Q873.6 703.4 867.8 707.0 L522.4 922.6 Q513.2 928.3 504.1 922.7 L150.1 705.8 Q144.2 702.1 144.2 695.2 L144.2 437.2 Q144.2 436.2 143.3 435.7 L141.0 434.3 Q137.9 432.5 137.9 428.8 L137.9 358.1 Q137.9 351.7 143.5 348.4 L502.0 138.1 Q510.8 133.0 519.5 138.1 Z"/></clipPath></defs>
+<g clip-path="url(#cube)">
+<path d="M137.9 351.7 L513.2 580.3 L513.2 658.6 L137.9 432.5 Z" fill="url(#lidL)"/>
+<path d="M513.2 580.3 L879.8 348.0 L879.8 431.2 L513.2 658.6 Z" fill="url(#lidR)"/>
+<path d="M510.8 133.0 L879.8 348.0 L513.2 580.3 L137.9 351.7 Z" fill="url(#top)"/>
+<path d="M137.9 349.8 L513.2 578.5 L879.8 346.1" stroke="#6ccbfe" stroke-width="3.7" stroke-opacity="0.9" stroke-linejoin="round" fill="none"/>
+<path d="M515.1 582.8 L515.1 657.4" stroke="#52b0fd" stroke-width="3.1" stroke-opacity="0.85"/>
+</g>
+</svg>

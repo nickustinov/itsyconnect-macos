@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.15.0
+
+- New app icon for macOS 26 and later, made in Icon Composer – it follows your Mac's icon style: light, dark, tinted or clear. On older macOS versions it looks as before
+
 ## 1.14.3
 
 - Fix charts going blank at some window widths – "Installations and deletions", "Analytics opt-in" and "Web preview engagement" drew their side-by-side bars a fraction of a pixel wide when the window was a certain size; the gap between bars now scales with the chart, so the bars stay visible (thanks @Gregorian-st)

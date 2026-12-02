@@ -1,0 +1,10 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="bodyL" x1="206.9" y1="779.8" x2="451.4" y2="582.1" gradientUnits="userSpaceOnUse"><stop stop-color="#015bcf"/><stop offset="1" stop-color="#1f7ff5"/></linearGradient><linearGradient id="bodyR" x1="850.9" y1="753.1" x2="535.7" y2="609.4" gradientUnits="userSpaceOnUse"><stop stop-color="#0870e2"/><stop offset="1" stop-color="#2998ff"/></linearGradient><clipPath id="cube"><path d="M519.5 138.1 L874.3 344.7 Q879.8 348.0 879.8 354.4 L879.8 427.6 Q879.8 431.2 876.7 433.1 L874.5 434.4 Q873.6 435.0 873.6 436.0 L873.6 696.5 Q873.6 703.4 867.8 707.0 L522.4 922.6 Q513.2 928.3 504.1 922.7 L150.1 705.8 Q144.2 702.1 144.2 695.2 L144.2 437.2 Q144.2 436.2 143.3 435.7 L141.0 434.3 Q137.9 432.5 137.9 428.8 L137.9 358.1 Q137.9 351.7 143.5 348.4 L502.0 138.1 Q510.8 133.0 519.5 138.1 Z"/></clipPath></defs>
+<g clip-path="url(#cube)">
+<path d="M144.2 436.2 L513.2 658.6 L513.2 928.3 L144.2 702.1 Z" fill="url(#bodyL)"/>
+<path d="M513.2 658.6 L873.6 435.0 L873.6 703.4 L513.2 928.3 Z" fill="url(#bodyR)"/>
+<path d="M144.2 437.7 L513.2 660.1 L873.6 436.4" stroke="#0758b7" stroke-width="3.7" stroke-opacity="1" stroke-linejoin="round" fill="none"/>
+<path d="M144.2 440.9 L513.2 663.4 L873.6 439.7" stroke="#3d8cea" stroke-width="2.5" stroke-opacity="0.7" stroke-linejoin="round" fill="none"/>
+<path d="M515.1 663.6 L515.1 925.8" stroke="#52b0fd" stroke-width="3.1" stroke-opacity="0.85"/>
+</g>
+</svg>

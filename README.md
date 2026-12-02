@@ -159,6 +159,8 @@ npm run db:studio             # Drizzle Studio
 npm run lint                  # ESLint
 ```
 
+Building the app (`electron:make:dmg` or the release script) needs macOS 26 or later with Xcode 26 or later: the app icon, `public/icon.icon`, is an Icon Composer file that Electron Packager compiles with `actool`. `public/icon.icns` stays as the fallback icon and the DMG's volume icon.
+
 ## Architecture
 
 ```
