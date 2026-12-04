@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.15.1
+
+- Fix cut-off Y axis labels on the Performance charts – on Battery, Termination and Hang the numbers and units didn't fit the axis; the axis now widens to fit its labels, and each chart shows its unit once, under its title (thanks @Gregorian-st)
+- Fix missing lines on Performance charts with more than one metric – the metrics shared line keys, so only the last one was drawn while the legend listed them all; each metric now has its own lines, colour and legend entries, named by metric, with p50 solid and p90 dashed
+
 ## 1.15.0
 
 - New app icon for macOS 26 and later, made in Icon Composer – it follows your Mac's icon style: light, dark, tinted or clear. On older macOS versions it looks as before
