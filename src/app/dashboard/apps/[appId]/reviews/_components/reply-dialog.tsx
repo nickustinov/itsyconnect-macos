@@ -82,7 +82,7 @@ export function ReplyDialog({
             {t("reviews.replyDescription")}
           </DialogDescription>
         </DialogHeader>
-        <div className="space-y-2">
+        <div className="min-w-0 space-y-2">
           {replyTarget && (() => {
             const isForeign = NON_ENGLISH_TERRITORIES.has(replyTarget.territory);
             const translated = showTranslation[replyTarget.id] && translations[replyTarget.id];
@@ -95,10 +95,10 @@ export function ReplyDialog({
                     {replyTarget.reviewerNickname}
                   </span>
                 </div>
-                <p className="text-sm font-medium">
+                <p className="text-sm font-medium break-words">
                   {translated ? translations[replyTarget.id].title : replyTarget.title}
                 </p>
-                <p className="text-sm text-muted-foreground max-h-24 overflow-y-auto">
+                <p className="text-sm text-muted-foreground max-h-24 overflow-y-auto break-words">
                   {translated ? translations[replyTarget.id].body : replyTarget.body}
                 </p>
                 {isForeign && (

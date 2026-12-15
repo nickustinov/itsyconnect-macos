@@ -22,19 +22,19 @@ export function GuidanceField({ value, onChange, onBlur }: GuidanceFieldProps) {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="rounded-md border bg-muted/30">
+    <div className="min-w-0 rounded-md border bg-muted/30">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="flex w-full items-center gap-2 px-3 py-2 text-left"
+        className="flex w-full min-w-0 items-center gap-2 px-3 py-2 text-left"
       >
         <CaretRight
           size={12}
           className={`shrink-0 text-muted-foreground transition-transform ${open ? "rotate-90" : ""}`}
         />
-        <span className="text-sm font-medium">{t("guidanceField.title")}</span>
+        <span className="shrink-0 text-sm font-medium">{t("guidanceField.title")}</span>
         {!open && (
-          <span className="truncate text-xs text-muted-foreground">
+          <span className="min-w-0 flex-1 truncate text-xs text-muted-foreground">
             {value ? value : t("guidanceField.collapsedPlaceholder")}
           </span>
         )}
@@ -46,7 +46,7 @@ export function GuidanceField({ value, onChange, onBlur }: GuidanceFieldProps) {
             onChange={(e) => onChange(e.target.value)}
             onBlur={onBlur}
             placeholder={t("guidanceField.placeholder")}
-            className="min-h-20 text-sm"
+            className="min-h-20 max-h-48 text-sm"
             maxLength={2000}
             autoFocus
           />
